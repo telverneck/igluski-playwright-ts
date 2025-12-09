@@ -13,6 +13,12 @@ export class HomePage {
   readonly aboutUsLink: Locator;
   readonly servicesLink: Locator;
 
+  //TODO: Add the rest of the links
+
+
+
+
+  
   // Promo Message
   readonly promoCloseButton: Locator;
   readonly promoMessage: Locator;
